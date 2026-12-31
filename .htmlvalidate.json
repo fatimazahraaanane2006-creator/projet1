@@ -1,7 +1,7 @@
 {
-"rules":{
-"clase-order":"error",
-"no-dup-id":"error",
-"element-permitted-content":"error"
-}
+  "rules": {
+    "class-order": "error",
+    "no-dup-id": "error",
+    "element-permitted-content": "error"
+  }
 }
